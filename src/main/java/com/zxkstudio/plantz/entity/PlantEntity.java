@@ -23,6 +23,9 @@ public abstract class PlantEntity extends PathfinderMob implements GeoEntity {
     private static final RawAnimation ACTION = RawAnimation.begin().thenPlay("action");
     private static final RawAnimation WARMUP = RawAnimation.begin().thenPlay("warmup");
 
+    /** True only while a plant explosion is being resolved, so plants are not hurt by their own blasts. */
+    public static boolean plantExplosionActive = false;
+
     private final AnimatableInstanceCache cache = GeckoLibUtil.createInstanceCache(this);
 
     protected PlantEntity(EntityType<? extends PlantEntity> type, Level level) {
@@ -39,6 +42,11 @@ public abstract class PlantEntity extends PathfinderMob implements GeoEntity {
 
     protected RawAnimation mainAnimation() {
         return IDLE;
+    }
+
+    @Override
+    public boolean ignoreExplosion() {
+        return plantExplosionActive;
     }
 
     @Override

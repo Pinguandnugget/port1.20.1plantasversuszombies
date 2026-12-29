@@ -7,21 +7,12 @@ import net.minecraft.network.syncher.SynchedEntityData;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.monster.Zombie;
-import net.minecraft.world.level.Explosion;
-import net.minecraft.world.level.ExplosionDamageCalculator;
 import net.minecraft.world.level.Level;
 
 /** Plant that arms a fuse when a zombie comes close and then explodes (without hurting other plants). */
 public abstract class ExplosivePlant extends PlantEntity {
     private static final EntityDataAccessor<Integer> SWELL_DIR =
             SynchedEntityData.defineId(ExplosivePlant.class, EntityDataSerializers.INT);
-
-    private static final ExplosionDamageCalculator PLANT_SAFE = new ExplosionDamageCalculator() {
-        @Override
-        public boolean shouldDamageEntity(Explosion explosion, Entity entity) {
-            return !(entity instanceof PlantEntity);
-        }
-    };
 
     private int swell;
 
@@ -79,8 +70,13 @@ public abstract class ExplosivePlant extends PlantEntity {
     protected void explode() {
         this.setSwellDir(-1);
         this.onExplode();
-        this.level().explode(this, null, PLANT_SAFE, this.getX(), this.getY(0.5D), this.getZ(),
-                this.getExplosionRadius(), false, Level.ExplosionInteraction.NONE);
+        PlantEntity.plantExplosionActive = true;
+        try {
+            this.level().explode(this, null, null, this.getX(), this.getY(0.5D), this.getZ(),
+                    this.getExplosionRadius(), false, Level.ExplosionInteraction.NONE);
+        } finally {
+            PlantEntity.plantExplosionActive = false;
+        }
         this.discard();
     }
 
