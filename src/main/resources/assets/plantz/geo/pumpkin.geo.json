@@ -1,0 +1,63 @@
+{
+ "format_version": "1.12.0",
+ "minecraft:geometry": [
+  {
+   "description": {
+    "identifier": "geometry.pumpkin",
+    "texture_width": 128,
+    "texture_height": 128,
+    "visible_bounds_width": 4,
+    "visible_bounds_height": 4,
+    "visible_bounds_offset": [
+     0,
+     1,
+     0
+    ]
+   },
+   "bones": [
+    {
+     "name": "body",
+     "pivot": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -8.0,
+        0.0,
+        -8.0
+       ],
+       "size": [
+        16.0,
+        8.0,
+        16.0
+       ],
+       "uv": [
+        0,
+        0
+       ]
+      },
+      {
+       "origin": [
+        -7.0,
+        0.0,
+        -7.0
+       ],
+       "size": [
+        14.0,
+        4.0,
+        14.0
+       ],
+       "uv": [
+        4,
+        24
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

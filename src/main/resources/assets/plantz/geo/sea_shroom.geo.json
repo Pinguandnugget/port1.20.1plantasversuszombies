@@ -1,0 +1,302 @@
+{
+ "format_version": "1.12.0",
+ "minecraft:geometry": [
+  {
+   "description": {
+    "identifier": "geometry.sea_shroom",
+    "texture_width": 32,
+    "texture_height": 32,
+    "visible_bounds_width": 4,
+    "visible_bounds_height": 4,
+    "visible_bounds_offset": [
+     0,
+     1,
+     0
+    ]
+   },
+   "bones": [
+    {
+     "name": "body",
+     "pivot": [
+      -0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "head",
+     "pivot": [
+      -0.0,
+      0.0174,
+      0.0133
+     ],
+     "parent": "body",
+     "cubes": [
+      {
+       "origin": [
+        -3.0,
+        0.0,
+        -3.0
+       ],
+       "size": [
+        6.0,
+        6.0,
+        6.0
+       ],
+       "uv": [
+        0,
+        13
+       ]
+      },
+      {
+       "origin": [
+        -1.0,
+        0.5,
+        -4.0
+       ],
+       "size": [
+        2.0,
+        2.0,
+        1.0
+       ],
+       "uv": [
+        24,
+        17
+       ]
+      }
+     ]
+    },
+    {
+     "name": "barrel",
+     "pivot": [
+      -0.0,
+      1.5,
+      -4.0
+     ],
+     "parent": "head",
+     "cubes": [
+      {
+       "origin": [
+        -1.5,
+        0.0,
+        -5.0
+       ],
+       "size": [
+        3.0,
+        3.0,
+        1.0
+       ],
+       "uv": [
+        24,
+        13
+       ]
+      }
+     ]
+    },
+    {
+     "name": "cap",
+     "pivot": [
+      -0.0,
+      4.212,
+      -0.0586
+     ],
+     "parent": "head",
+     "rotation": [
+      5.0019,
+      -0.0,
+      0.0
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -3.5,
+        3.5228,
+        -3.2533
+       ],
+       "size": [
+        7.0,
+        4.0,
+        7.0
+       ],
+       "uv": [
+        2,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "name": "roots",
+     "pivot": [
+      -0.0,
+      1.0,
+      0.0
+     ],
+     "parent": "body"
+    },
+    {
+     "name": "rootTR",
+     "pivot": [
+      2.0,
+      1.0,
+      -1.5
+     ],
+     "parent": "roots",
+     "cubes": [
+      {
+       "origin": [
+        2.0,
+        -4.0,
+        -2.0
+       ],
+       "size": [
+        0.0,
+        5.0,
+        1.0
+       ],
+       "uv": [
+        26,
+        24
+       ]
+      }
+     ]
+    },
+    {
+     "name": "rootTL",
+     "pivot": [
+      -2.0,
+      1.0,
+      -1.5
+     ],
+     "parent": "roots",
+     "cubes": [
+      {
+       "origin": [
+        -2.0,
+        -4.0,
+        -2.0
+       ],
+       "size": [
+        0.0,
+        5.0,
+        1.0
+       ],
+       "uv": [
+        25,
+        24
+       ]
+      }
+     ]
+    },
+    {
+     "name": "rootTBR",
+     "pivot": [
+      2.0,
+      1.0,
+      1.5
+     ],
+     "parent": "roots",
+     "cubes": [
+      {
+       "origin": [
+        2.0,
+        -4.0,
+        1.0
+       ],
+       "size": [
+        0.0,
+        5.0,
+        1.0
+       ],
+       "uv": [
+        26,
+        24
+       ]
+      }
+     ]
+    },
+    {
+     "name": "rootBL",
+     "pivot": [
+      -2.0,
+      1.0,
+      1.5
+     ],
+     "parent": "roots",
+     "cubes": [
+      {
+       "origin": [
+        -2.0,
+        -4.0,
+        1.0
+       ],
+       "size": [
+        0.0,
+        5.0,
+        1.0
+       ],
+       "uv": [
+        25,
+        24
+       ]
+      }
+     ]
+    },
+    {
+     "name": "rootML",
+     "pivot": [
+      -2.75,
+      1.0,
+      0.0
+     ],
+     "parent": "roots",
+     "cubes": [
+      {
+       "origin": [
+        -2.75,
+        -4.0,
+        -0.5
+       ],
+       "size": [
+        0.0,
+        5.0,
+        1.0
+       ],
+       "uv": [
+        25,
+        24
+       ]
+      }
+     ]
+    },
+    {
+     "name": "rootMR",
+     "pivot": [
+      2.75,
+      1.0,
+      0.0
+     ],
+     "parent": "roots",
+     "cubes": [
+      {
+       "origin": [
+        2.75,
+        -4.0,
+        -0.5
+       ],
+       "size": [
+        0.0,
+        5.0,
+        1.0
+       ],
+       "uv": [
+        26,
+        24
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+assets/plantz/sounds/entity/zombie/imp/hurt1.ogg	Bad CRC-32 for file 'assets/plantz/sounds/entity/zombie/imp/
+assets/plantz/sounds/entity/zombie/imp/hurt2.ogg	Bad magic number for file header
+assets/plantz/sounds/entity/zombie/imp/hurt3.ogg	Bad magic number for file header
+assets/plantz/sounds/entity/zombie/imp/hurt4.ogg	Bad magic number for file header
+assets/plantz/sounds/entity/zombie/imp/hurt5.ogg	Bad magic number for file header
+assets/plantz/sounds/entity/zombie/pirate_captain/ambient1.ogg	Bad magic number for file header
+assets/plantz/sounds/entity/zombie/pirate_captain/ambient2.ogg	Bad magic number for file header
+assets/plantz/sounds/entity/zombie/pirate_captain/ambient3.ogg	Bad magic number for file header
+assets/plantz/sounds/entity/zombie/pirate_captain/death1.ogg	Bad magic number for file header
+assets/plantz/sounds/entity/zombie/pirate_captain/death2.ogg	Bad magic number for file header
+assets/plantz/sounds/entity/zombie/pirate_captain/death3.ogg	Bad magic number for file header
+assets/plantz/sounds/entity/zombie/pirate_captain/hurt1.ogg	Bad magic number for file header
+assets/plantz/sounds/entity/zombie/pirate_captain/hurt2.ogg	Bad magic number for file header
+assets/plantz/sounds/entity/zombie/pirate_captain/hurt3.ogg	Bad magic number for file header
+assets/plantz/sounds/entity/zombie/pirate_captain/shoot1.ogg	Bad magic number for file header
+assets/plantz/sounds/entity/zombie/pirate_captain/shoot2.ogg	Bad magic number for file header
+assets/plantz/sounds/entity/zombie/pirate_captain/shoot3.ogg	Bad magic number for file header
+assets/plantz/sounds/entity/zombie/pirate_captain_ghost/ambient1.ogg	Bad magic number for file header
+assets/plantz/sounds/entity/zombie/pirate_captain_ghost/ambient2.ogg	Bad magic number for file header
+assets/plantz/sounds/entity/zombie/pirate_captain_ghost/ambient3.ogg	Bad magic number for file header
+assets/plantz/sounds/entity/zombie/pirate_captain_ghost/hurt1.ogg	Bad magic number for file header
+assets/plantz/sounds/entity/zombie/pirate_captain_ghost/hurt2.ogg	Bad magic number for file header
+assets/plantz/sounds/entity/zombie/pirate_captain_ghost/hurt3.ogg	Bad magic number for file header
+assets/plantz/sounds/entity/zombie/robo_zombie/ambient1.ogg	Bad magic number for file header
+assets/plantz/sounds/entity/zombie/robo_zombie/ambient2.ogg	Bad magic number for file header
+assets/plantz/sounds/entity/zombie/robo_zombie/ambient3.ogg	Bad magic number for file header
+assets/plantz/sounds/entity/zombie/robo_zombie/death1.ogg	Bad magic number for file header
+assets/plantz/sounds/entity/zombie/robo_zombie/death2.ogg	Bad magic number for file header
+assets/plantz/sounds/entity/zombie/robo_zombie/hurt1.ogg	Bad magic number for file header
+assets/plantz/sounds/entity/zombie/robo_zombie/hurt2.ogg	Bad magic number for file header
+assets/plantz/sounds/music/raid/loon_griefers_low.ogg	Error -3 while decompressing data: invalid distance code

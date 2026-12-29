@@ -1,0 +1,241 @@
+{
+ "format_version": "1.12.0",
+ "minecraft:geometry": [
+  {
+   "description": {
+    "identifier": "geometry.cherry_bomb",
+    "texture_width": 64,
+    "texture_height": 64,
+    "visible_bounds_width": 4,
+    "visible_bounds_height": 4,
+    "visible_bounds_offset": [
+     0,
+     1,
+     0
+    ]
+   },
+   "bones": [
+    {
+     "name": "body",
+     "pivot": [
+      -1.0,
+      18.0,
+      -1.0
+     ]
+    },
+    {
+     "name": "stem",
+     "pivot": [
+      -0.0,
+      17.875,
+      0.25
+     ],
+     "parent": "body"
+    },
+    {
+     "name": "stem2",
+     "pivot": [
+      -0.0,
+      7.0,
+      0.0
+     ],
+     "parent": "stem",
+     "cubes": [
+      {
+       "origin": [
+        -6.0,
+        7.0,
+        0.0
+       ],
+       "size": [
+        12.0,
+        11.0,
+        0.0
+       ],
+       "uv": [
+        32,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "name": "leaves",
+     "pivot": [
+      -1.0,
+      18.0,
+      0.0
+     ],
+     "parent": "stem"
+    },
+    {
+     "name": "leaf1",
+     "pivot": [
+      -1.0,
+      18.0,
+      0.0
+     ],
+     "parent": "leaves",
+     "cubes": [
+      {
+       "origin": [
+        -6.0,
+        18.0,
+        -3.0
+       ],
+       "size": [
+        5.0,
+        0.0,
+        6.0
+       ],
+       "uv": [
+        32,
+        11
+       ]
+      }
+     ]
+    },
+    {
+     "name": "leaf1_tip_2",
+     "pivot": [
+      -6.0,
+      18.0,
+      0.0
+     ],
+     "parent": "leaf1",
+     "cubes": [
+      {
+       "origin": [
+        -9.0,
+        18.0,
+        -3.0
+       ],
+       "size": [
+        3.0,
+        0.0,
+        6.0
+       ],
+       "uv": [
+        34,
+        17
+       ]
+      }
+     ]
+    },
+    {
+     "name": "leaf2",
+     "pivot": [
+      -1.0,
+      18.0,
+      0.0
+     ],
+     "parent": "leaves",
+     "rotation": [
+      180.0004,
+      -0.0,
+      180.0004
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -6.0,
+        18.0,
+        -3.0
+       ],
+       "size": [
+        5.0,
+        0.0,
+        6.0
+       ],
+       "uv": [
+        32,
+        11
+       ]
+      }
+     ]
+    },
+    {
+     "name": "leaf2_tip_2",
+     "pivot": [
+      -6.0,
+      18.0,
+      0.0
+     ],
+     "parent": "leaf2",
+     "cubes": [
+      {
+       "origin": [
+        -9.0,
+        18.0,
+        -3.0
+       ],
+       "size": [
+        3.0,
+        0.0,
+        6.0
+       ],
+       "uv": [
+        34,
+        17
+       ]
+      }
+     ]
+    },
+    {
+     "name": "head_1",
+     "pivot": [
+      4.5,
+      7.0,
+      0.5
+     ],
+     "parent": "stem",
+     "cubes": [
+      {
+       "origin": [
+        1.0,
+        0.0,
+        -3.5
+       ],
+       "size": [
+        7.0,
+        7.0,
+        7.0
+       ],
+       "uv": [
+        0,
+        16
+       ]
+      }
+     ]
+    },
+    {
+     "name": "head_2",
+     "pivot": [
+      -3.5,
+      8.0,
+      0.0
+     ],
+     "parent": "stem",
+     "cubes": [
+      {
+       "origin": [
+        -8.0,
+        0.0,
+        -4.5
+       ],
+       "size": [
+        8.0,
+        8.0,
+        8.0
+       ],
+       "uv": [
+        0,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
