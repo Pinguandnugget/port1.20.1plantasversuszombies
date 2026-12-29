@@ -7,6 +7,7 @@ Files derived from the original stay under MPL-2.0 (see `LICENSE`).
 ## Estado
 Primer lote jugable (spawn eggs en la pestaña de huevos): Peashooter (dispara guisantes), Sunflower (suelta el ítem Sun),
 Wall-nut, Browncoat (camina y ataca plantas), proyectil Pea. Modelos GeckoLib de 70 entidades ya convertidos en `assets/plantz/geo`.
+Fase 3: Sun (entidad), Cherry Bomb, Potato Mine, paquetes de semillas, recetas/tags/loot convertidos.
 Fase 2: animaciones del original convertidas a GeckoLib (idle en bucle y `action` al disparar / soltar sol).
 Ver `PORTING.md` para el detalle y lo pendiente.
 

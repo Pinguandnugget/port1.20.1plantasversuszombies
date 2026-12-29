@@ -2,6 +2,9 @@ package com.zxkstudio.plantz.registry;
 
 import com.zxkstudio.plantz.PlantzMod;
 import com.zxkstudio.plantz.entity.BrownCoat;
+import com.zxkstudio.plantz.entity.CherryBomb;
+import com.zxkstudio.plantz.entity.PotatoMine;
+import com.zxkstudio.plantz.entity.Sun;
 import com.zxkstudio.plantz.entity.PeaProjectile;
 import com.zxkstudio.plantz.entity.PeaShooter;
 import com.zxkstudio.plantz.entity.PlantEntity;
@@ -34,6 +37,21 @@ public class ModEntities {
                     .sized(0.7F, 1.0F).clientTrackingRange(8)
                     .build(PlantzMod.id("wallnut").toString()));
 
+    public static final RegistryObject<EntityType<CherryBomb>> CHERRYBOMB = ENTITIES.register("cherrybomb",
+            () -> EntityType.Builder.of(CherryBomb::new, MobCategory.MISC)
+                    .sized(0.6F, 0.9F).clientTrackingRange(8)
+                    .build(PlantzMod.id("cherrybomb").toString()));
+
+    public static final RegistryObject<EntityType<PotatoMine>> POTATOMINE = ENTITIES.register("potatomine",
+            () -> EntityType.Builder.of(PotatoMine::new, MobCategory.MISC)
+                    .sized(0.6F, 0.5F).clientTrackingRange(8)
+                    .build(PlantzMod.id("potatomine").toString()));
+
+    public static final RegistryObject<EntityType<Sun>> SUN = ENTITIES.register("sun",
+            () -> EntityType.Builder.<Sun>of(Sun::new, MobCategory.MISC)
+                    .sized(0.5F, 0.5F).clientTrackingRange(8).updateInterval(10).fireImmune()
+                    .build(PlantzMod.id("sun").toString()));
+
     public static final RegistryObject<EntityType<BrownCoat>> BROWNCOAT = ENTITIES.register("browncoat",
             () -> EntityType.Builder.of(BrownCoat::new, MobCategory.MONSTER)
                     .sized(0.6F, 1.95F).clientTrackingRange(8)
@@ -48,6 +66,8 @@ public class ModEntities {
         event.put(PEASHOOTER.get(), PlantEntity.createPlantAttributes(20.0D).build());
         event.put(SUNFLOWER.get(), PlantEntity.createPlantAttributes(20.0D).build());
         event.put(WALLNUT.get(), PlantEntity.createPlantAttributes(80.0D).build());
+        event.put(CHERRYBOMB.get(), PlantEntity.createPlantAttributes(20.0D).build());
+        event.put(POTATOMINE.get(), PlantEntity.createPlantAttributes(20.0D).build());
         event.put(BROWNCOAT.get(), Zombie.createAttributes().build());
     }
 }

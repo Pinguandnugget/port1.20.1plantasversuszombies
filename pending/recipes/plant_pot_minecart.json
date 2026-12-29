@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    [
+      {
+        "item": "plantz:plant_pot"
+      }
+    ],
+    [
+      {
+        "item": "minecraft:minecart"
+      }
+    ]
+  ],
+  "result": {
+    "item": "plantz:plant_pot_minecart"
+  }
+}

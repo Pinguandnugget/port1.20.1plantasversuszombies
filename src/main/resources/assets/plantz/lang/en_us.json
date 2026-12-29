@@ -495,5 +495,9 @@
   "item.plantz.peashooter_spawn_egg": "Peashooter Spawn Egg",
   "item.plantz.sunflower_spawn_egg": "Sunflower Spawn Egg",
   "item.plantz.wallnut_spawn_egg": "Wall Nut Spawn Egg",
-  "entity.plantz.pea": "Pea"
+  "entity.plantz.pea": "Pea",
+  "itemGroup.plantz.main": "Plants & Zombies",
+  "item.plantz.cherrybomb_spawn_egg": "Cherry Bomb Spawn Egg",
+  "item.plantz.potatomine_spawn_egg": "Potato Mine Spawn Egg",
+  "entity.plantz.sun": "Sun"
 }

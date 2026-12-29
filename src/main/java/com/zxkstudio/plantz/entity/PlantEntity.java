@@ -21,6 +21,7 @@ public abstract class PlantEntity extends PathfinderMob implements GeoEntity {
     public static final String ACTION_ANIM = "action";
     private static final RawAnimation IDLE = RawAnimation.begin().thenLoop("idle");
     private static final RawAnimation ACTION = RawAnimation.begin().thenPlay("action");
+    private static final RawAnimation WARMUP = RawAnimation.begin().thenPlay("warmup");
 
     private final AnimatableInstanceCache cache = GeckoLibUtil.createInstanceCache(this);
 
@@ -34,6 +35,10 @@ public abstract class PlantEntity extends PathfinderMob implements GeoEntity {
                 .add(Attributes.MAX_HEALTH, health)
                 .add(Attributes.MOVEMENT_SPEED, 0.0D)
                 .add(Attributes.KNOCKBACK_RESISTANCE, 1.0D);
+    }
+
+    protected RawAnimation mainAnimation() {
+        return IDLE;
     }
 
     @Override
@@ -56,9 +61,10 @@ public abstract class PlantEntity extends PathfinderMob implements GeoEntity {
 
     @Override
     public void registerControllers(AnimatableManager.ControllerRegistrar controllers) {
-        controllers.add(new AnimationController<>(this, "main", 0, state -> state.setAndContinue(IDLE)));
+        controllers.add(new AnimationController<>(this, "main", 0, state -> state.setAndContinue(this.mainAnimation())));
         controllers.add(new AnimationController<>(this, ACTION_CONTROLLER, 0, state -> PlayState.STOP)
-                .triggerableAnim(ACTION_ANIM, ACTION));
+                .triggerableAnim(ACTION_ANIM, ACTION)
+                .triggerableAnim("warmup", WARMUP));
     }
 
     @Override

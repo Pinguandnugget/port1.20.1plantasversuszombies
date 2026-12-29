@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "plantz:brainz_alloy_fence",
+      "required": false
+    },
+    {
+      "id": "#minecraft:lightning_rods",
+      "required": false
+    },
+    {
+      "id": "#minecraft:bars",
+      "required": false
+    },
+    {
+      "id": "#minecraft:rails",
+      "required": false
+    },
+    {
+      "id": "#minecraft:chains",
+      "required": false
+    }
+  ]
+}

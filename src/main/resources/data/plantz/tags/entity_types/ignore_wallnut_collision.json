@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minecraft:experience_orb",
+      "required": false
+    },
+    {
+      "id": "minecraft:item",
+      "required": false
+    },
+    "plantz:sun",
+    {
+      "id": "plantz:lawn_mower",
+      "required": false
+    },
+    {
+      "id": "#plantz:plant",
+      "required": false
+    }
+  ]
+}

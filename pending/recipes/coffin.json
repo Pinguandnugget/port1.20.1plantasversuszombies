@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "=": {
+      "tag": "minecraft:wooden_trapdoors"
+    },
+    "#": {
+      "tag": "minecraft:wooden_slabs"
+    }
+  },
+  "pattern": [
+    "===",
+    "###"
+  ],
+  "result": {
+    "item": "plantz:coffin"
+  }
+}

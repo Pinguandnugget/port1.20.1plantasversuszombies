@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "brainz_alloy",
+  "ingredients": [
+    {
+      "item": "plantz:brainz_alloy_block"
+    }
+  ],
+  "result": {
+    "item": "plantz:brainz_alloy",
+    "count": 9
+  }
+}
