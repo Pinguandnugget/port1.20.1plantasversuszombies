@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minecraft:zombie",
+      "required": false
+    },
+    {
+      "id": "minecraft:husk",
+      "required": false
+    },
+    {
+      "id": "minecraft:drowned",
+      "required": false
+    },
+    "plantz:browncoat",
+    {
+      "id": "plantz:newspaper_zombie",
+      "required": false
+    },
+    {
+      "id": "plantz:soldier_zombie",
+      "required": false
+    }
+  ]
+}

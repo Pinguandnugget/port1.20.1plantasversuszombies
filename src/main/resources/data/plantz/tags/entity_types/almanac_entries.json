@@ -1,0 +1,118 @@
+{
+  "replace": false,
+  "values": [
+    "plantz:peashooter",
+    "plantz:sunflower",
+    "plantz:cherrybomb",
+    "plantz:wallnut",
+    "plantz:potatomine",
+    {
+      "id": "plantz:ice_peashooter",
+      "required": false
+    },
+    {
+      "id": "plantz:chomper",
+      "required": false
+    },
+    {
+      "id": "plantz:repeater",
+      "required": false
+    },
+    {
+      "id": "plantz:puffshroom",
+      "required": false
+    },
+    {
+      "id": "plantz:sunshroom",
+      "required": false
+    },
+    {
+      "id": "plantz:fumeshroom",
+      "required": false
+    },
+    {
+      "id": "plantz:grave_buster",
+      "required": false
+    },
+    {
+      "id": "plantz:hypnoshroom",
+      "required": false
+    },
+    {
+      "id": "plantz:scaredyshroom",
+      "required": false
+    },
+    {
+      "id": "plantz:iceshroom",
+      "required": false
+    },
+    {
+      "id": "plantz:doomshroom",
+      "required": false
+    },
+    {
+      "id": "plantz:squash",
+      "required": false
+    },
+    {
+      "id": "plantz:tanglekelp",
+      "required": false
+    },
+    {
+      "id": "plantz:seashroom",
+      "required": false
+    },
+    {
+      "id": "plantz:cactus",
+      "required": false
+    },
+    {
+      "id": "plantz:pumpkin",
+      "required": false
+    },
+    {
+      "id": "plantz:cabbagepult",
+      "required": false
+    },
+    {
+      "id": "plantz:kernelpult",
+      "required": false
+    },
+    {
+      "id": "plantz:coffeebean",
+      "required": false
+    },
+    {
+      "id": "plantz:melonpult",
+      "required": false
+    },
+    {
+      "id": "plantz:winter_melon",
+      "required": false
+    },
+    {
+      "id": "plantz:bonkchoy",
+      "required": false
+    },
+    {
+      "id": "plantz:explode_o_nut",
+      "required": false
+    },
+    {
+      "id": "plantz:fire_peashooter",
+      "required": false
+    },
+    {
+      "id": "plantz:electric_peashooter",
+      "required": false
+    },
+    {
+      "id": "plantz:lightning_reed",
+      "required": false
+    },
+    {
+      "id": "plantz:marigold",
+      "required": false
+    }
+  ]
+}

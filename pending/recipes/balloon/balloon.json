@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "/": [
+      {
+        "item": "minecraft:string"
+      }
+    ],
+    "@": [
+      {
+        "item": "minecraft:wind_charge"
+      }
+    ],
+    "#": [
+      {
+        "item": "minecraft:phantom_membrane"
+      }
+    ]
+  },
+  "pattern": [
+    " # ",
+    " @ ",
+    " / "
+  ],
+  "result": {
+    "item": "plantz:white_balloon",
+    "count": 16
+  }
+}

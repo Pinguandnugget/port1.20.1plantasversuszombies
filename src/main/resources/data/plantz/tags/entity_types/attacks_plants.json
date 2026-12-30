@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#minecraft:zombies",
+      "required": false
+    },
+    {
+      "id": "#plantz:zombie_raider",
+      "required": false
+    }
+  ]
+}

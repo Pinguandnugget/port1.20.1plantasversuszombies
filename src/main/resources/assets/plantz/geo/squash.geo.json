@@ -1,0 +1,197 @@
+{
+ "format_version": "1.12.0",
+ "minecraft:geometry": [
+  {
+   "description": {
+    "identifier": "geometry.squash",
+    "texture_width": 128,
+    "texture_height": 128,
+    "visible_bounds_width": 4,
+    "visible_bounds_height": 4,
+    "visible_bounds_offset": [
+     0,
+     1,
+     0
+    ]
+   },
+   "bones": [
+    {
+     "name": "body",
+     "pivot": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -8.0,
+        0.0,
+        -8.0
+       ],
+       "size": [
+        16.0,
+        10.0,
+        16.0
+       ],
+       "uv": [
+        0,
+        0
+       ]
+      },
+      {
+       "origin": [
+        -8.0,
+        0.0,
+        -8.0
+       ],
+       "size": [
+        16.0,
+        10.0,
+        16.0
+       ],
+       "uv": [
+        64,
+        0
+       ],
+       "inflate": 0.5
+      },
+      {
+       "origin": [
+        -7.0,
+        10.0,
+        -7.0
+       ],
+       "size": [
+        14.0,
+        8.0,
+        14.0
+       ],
+       "uv": [
+        56,
+        26
+       ],
+       "inflate": 0.5
+      },
+      {
+       "origin": [
+        -7.0,
+        10.0,
+        -7.0
+       ],
+       "size": [
+        14.0,
+        8.0,
+        14.0
+       ],
+       "uv": [
+        0,
+        26
+       ]
+      }
+     ]
+    },
+    {
+     "name": "cube_r1",
+     "pivot": [
+      -0.0,
+      18.0,
+      0.0
+     ],
+     "parent": "body",
+     "rotation": [
+      -18.9649,
+      8.5142,
+      20.9473
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -0.0,
+        17.0,
+        -1.0
+       ],
+       "size": [
+        0.0,
+        5.0,
+        2.0
+       ],
+       "uv": [
+        26,
+        46
+       ]
+      }
+     ]
+    },
+    {
+     "name": "cube_r2",
+     "pivot": [
+      -0.0,
+      18.0,
+      0.0
+     ],
+     "parent": "body",
+     "rotation": [
+      -114.7348,
+      69.2763,
+      -92.3608
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -0.0,
+        17.0,
+        -1.0
+       ],
+       "size": [
+        0.0,
+        5.0,
+        2.0
+       ],
+       "uv": [
+        26,
+        46
+       ]
+      }
+     ]
+    },
+    {
+     "name": "locator_hat",
+     "pivot": [
+      -0.0,
+      18.0,
+      0.0
+     ],
+     "parent": "body"
+    },
+    {
+     "name": "brow",
+     "pivot": [
+      -0.0,
+      13.0,
+      -7.0
+     ],
+     "parent": "body",
+     "cubes": [
+      {
+       "origin": [
+        -6.0,
+        12.0,
+        -8.0
+       ],
+       "size": [
+        12.0,
+        2.0,
+        1.0
+       ],
+       "uv": [
+        0,
+        48
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "plantz:pea",
+    {
+      "id": "plantz:pea_fire",
+      "required": false
+    },
+    {
+      "id": "plantz:pea_ice",
+      "required": false
+    },
+    {
+      "id": "plantz:spore",
+      "required": false
+    },
+    {
+      "id": "plantz:melon",
+      "required": false
+    },
+    {
+      "id": "plantz:needle",
+      "required": false
+    }
+  ]
+}

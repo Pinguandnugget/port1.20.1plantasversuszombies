@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": [
+      {
+        "item": "minecraft:iron_ingot"
+      }
+    ],
+    "@": [
+      {
+        "item": "minecraft:iron_trapdoor"
+      }
+    ],
+    "*": [
+      {
+        "item": "plantz:newspaper"
+      }
+    ]
+  },
+  "pattern": [
+    "###",
+    "#*@"
+  ],
+  "result": {
+    "item": "plantz:mailbox"
+  }
+}

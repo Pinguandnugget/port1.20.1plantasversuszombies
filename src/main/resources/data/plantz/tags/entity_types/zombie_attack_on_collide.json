@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "plantz:wallnut",
+    {
+      "id": "plantz:explode_o_nut",
+      "required": false
+    },
+    {
+      "id": "plantz:hypnoshroom",
+      "required": false
+    }
+  ]
+}

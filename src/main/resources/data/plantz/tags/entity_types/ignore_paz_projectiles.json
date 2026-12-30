@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "plantz:lawn_mower",
+      "required": false
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "required": false
+    },
+    {
+      "id": "minecraft:item_frame",
+      "required": false
+    },
+    {
+      "id": "#minecraft:boat",
+      "required": false
+    },
+    {
+      "id": "#c:minecarts",
+      "required": false
+    },
+    {
+      "id": "#c:item_frames",
+      "required": false
+    }
+  ]
+}
